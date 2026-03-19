@@ -11,6 +11,14 @@
   A modern weather dashboard built with a <b>TypeScript + Tailwind</b> frontend and an <b>Express backend proxy</b> for OpenWeather API calls.
 </p>
 
+## App Preview
+
+<p align="center">
+  <img alt="WeatherApp mobile preview" src="WeatherApp-master/frontend/public/app-preview.png" width="360" />
+</p>
+
+> For full project documentation, see `WeatherApp-master/README.md`.
+
 ---
 
 ## Features
